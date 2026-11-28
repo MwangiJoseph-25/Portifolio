@@ -45,14 +45,22 @@ export function mount(target, ...children) {
   append(target, children);
 }
 
-/** Text that may be a "[edit: ...]" placeholder from config.js. */
+export const isPlaceholder = (value) => /^\[edit/i.test(String(value ?? ""));
+
+/** Placeholders are shown (dashed) while you work locally, and hidden on the live site. */
+export const showPlaceholders = ["localhost", "127.0.0.1", ""].includes(location.hostname);
+
+/** Text that may be a "[edit: ...]" placeholder from config.js. Returns null for hidden placeholders. */
 export function text(value, tag = "span") {
   const str = String(value ?? "");
-  if (/^\[edit/i.test(str)) return h(tag, { class: "placeholder", title: "Placeholder: edit js/config.js" }, str);
+  if (isPlaceholder(str)) {
+    return showPlaceholders ? h(tag, { class: "placeholder", title: "Placeholder: edit js/config.js" }, str) : null;
+  }
   return h(tag, {}, str);
 }
 
-export const isPlaceholder = (value) => /^\[edit/i.test(String(value ?? ""));
+/** Drop placeholders from a list when they shouldn't be shown. */
+export const visible = (items = []) => items.filter((i) => showPlaceholders || !isPlaceholder(i));
 
 export function formatDate(value, opts = { day: "numeric", month: "short", year: "numeric" }) {
   const d = new Date(value);

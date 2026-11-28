@@ -1,10 +1,23 @@
 /* pages.js — renders the About, Now and Contact pages from config.js. */
 import CONFIG from "./config.js";
-import { h, qs, mount, text, formatDate } from "./utils.js";
+import { h, qs, mount, text, formatDate, visible, isPlaceholder, showPlaceholders } from "./utils.js";
 import { socialLinks, toast } from "./main.js";
 
 const page = document.body.dataset.page;
-const list = (items, cls = "") => h("ul", { class: cls }, items.map((i) => h("li", {}, text(i))));
+const list = (items, cls = "") => h("ul", { class: cls }, visible(items).map((i) => h("li", {}, text(i))));
+
+/** Fill a scrapbook section, or hide the whole section if there's nothing to show yet. */
+function fill(selector, content, isEmpty) {
+  const target = qs(selector);
+  if (!target) return;
+  if (isEmpty) {
+    target.closest("section").hidden = true;
+    return;
+  }
+  mount(target, content);
+}
+const emptyText = (s) => !s || (isPlaceholder(s) && !showPlaceholders);
+const emptyList = (arr) => visible(arr).length === 0;
 
 /* ---------- about ---------- */
 if (page === "about") {
@@ -14,7 +27,9 @@ if (page === "about") {
     photo.src = a.photo;
     photo.alt = `Photo of ${CONFIG.fullName}`;
   }
-  mount(qs("[data-about-caption]"), text(a.photoCaption));
+  const caption = qs("[data-about-caption]");
+  if (emptyText(a.photoCaption)) caption?.remove();
+  else mount(caption, text(a.photoCaption));
   mount(qs("[data-about-name]"), CONFIG.fullName);
   mount(qs("[data-about-location]"), CONFIG.location);
 
@@ -30,13 +45,17 @@ if (page === "about") {
       )
     )
   );
-  mount(qs("[data-about-enjoy]"), text(a.enjoyBuilding, "p"));
-  mount(qs("[data-about-approach]"), text(a.approach, "p"));
-  mount(qs("[data-about-motivation]"), text(a.motivation, "p"));
-  mount(qs("[data-about-learning]"), list(a.learning, "checklist"));
-  mount(qs("[data-about-interests]"), list(a.interests, "doodle-list"));
-  mount(qs("[data-about-facts]"), ...a.funFacts.map((f, i) => h("li", { class: `fact fact--${i % 6}` }, text(f))));
-  mount(qs("[data-about-toolbox]"), ...a.toolbox.map((t, i) => h("li", { class: `chip chip--${i % 6}` }, t)));
+  fill("[data-about-enjoy]", text(a.enjoyBuilding, "p"), emptyText(a.enjoyBuilding));
+  fill("[data-about-approach]", text(a.approach, "p"), emptyText(a.approach));
+  fill("[data-about-motivation]", text(a.motivation, "p"), emptyText(a.motivation));
+  fill("[data-about-learning]", list(a.learning, "checklist"), emptyList(a.learning));
+  fill("[data-about-interests]", list(a.interests, "doodle-list"), emptyList(a.interests));
+  fill("[data-about-toolbox]", a.toolbox.map((t, i) => h("li", { class: `chip chip--${i % 6}` }, t)), emptyList(a.toolbox));
+  fill(
+    "[data-about-facts]",
+    visible(a.funFacts).map((f, i) => h("li", { class: `fact fact--${i % 6}` }, text(f))),
+    emptyList(a.funFacts)
+  );
 }
 
 /* ---------- now ---------- */
@@ -51,16 +70,19 @@ if (page === "now") {
     ["interests", "current interests", "✦"],
     ["goals", "personal goals", "★"],
   ];
+  const filled = sections.filter(([key]) => !emptyList(n[key]));
   mount(
     qs("[data-now-grid]"),
-    ...sections.map(([key, label, icon], i) =>
-      h(
-        "section",
-        { class: `now-card now-card--${i % 6}`, "aria-labelledby": `now-${key}` },
-        h("h2", { class: "now-card__title", id: `now-${key}` }, h("span", { "aria-hidden": "true" }, `${icon} `), label),
-        list(n[key] || [])
-      )
-    )
+    ...(filled.length
+      ? filled.map(([key, label, icon], i) =>
+          h(
+            "section",
+            { class: `now-card now-card--${i % 6}`, "aria-labelledby": `now-${key}` },
+            h("h2", { class: "now-card__title", id: `now-${key}` }, h("span", { "aria-hidden": "true" }, `${icon} `), label),
+            list(n[key])
+          )
+        )
+      : [h("p", { class: "state" }, "✎ This page is being written. Check back soon!")])
   );
 }
 

@@ -64,8 +64,8 @@ const CONFIG = {
   // Only ever put the PUBLIC values here (project URL + anon / publishable key).
   // NEVER put the service_role / secret key in this file — it is public.
   supabase: {
-    url: "", // e.g. "https://abcdefgh.supabase.co"
-    anonKey: "", // e.g. "sb_publishable_..." or the legacy "eyJ..." anon key
+    url: "https://nhruucqonbtilxxkgwuz.supabase.co",
+    anonKey: "sb_publishable_io8Bpwk-X1KpfjdVuqZ_xA_hzz4KFSO",
   },
 
   // Optional contact form. Paste a Formspree (or similar) endpoint, or leave

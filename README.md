@@ -44,7 +44,7 @@ python3 -m http.server 8000
 
 Everything personal lives in **`js/config.js`**: name, intro, links, availability badge, interests, random thoughts, About page, Now page and integrations.
 
-Anything written as `"[edit: ...]"` is a **placeholder**. It shows on the site with a dashed outline until you replace it. Still to fill in:
+Anything written as `"[edit: ...]"` is a **placeholder**. On `localhost` it shows with a dashed outline so you can spot it. On the live site, placeholders are hidden automatically: sections that only contain placeholders disappear, and an unfilled Now page says "check back soon". Still to fill in:
 
 - About page: photo caption, what motivates you, hobbies, fun facts
 - Now page: everything (building, learning, exploring, reading, interests, goals)

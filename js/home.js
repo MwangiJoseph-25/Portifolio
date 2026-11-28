@@ -1,6 +1,6 @@
 /* home.js — fills the homepage from config.js and the live integrations. */
 import CONFIG from "./config.js";
-import { h, qs, mount, text, loadingState, emptyState, errorState } from "./utils.js";
+import { h, qs, mount, text, visible, loadingState, emptyState, errorState } from "./utils.js";
 import { socialLinks } from "./main.js";
 import { getArticles, articleCard } from "./devto.js";
 import { getFeaturedProjects, projectCard } from "./projects.js";
@@ -39,8 +39,8 @@ mount(
   )
 );
 
-mount(qs("[data-builds]"), ...CONFIG.whatIBuild.map((b) => h("li", {}, text(b))));
-mount(qs("[data-interests]"), ...CONFIG.currentInterests.map((i, n) => h("li", { class: `chip chip--${n % 6}` }, text(i))));
+mount(qs("[data-builds]"), ...visible(CONFIG.whatIBuild).map((b) => h("li", {}, text(b))));
+mount(qs("[data-interests]"), ...visible(CONFIG.currentInterests).map((i, n) => h("li", { class: `chip chip--${n % 6}` }, text(i))));
 
 /* latest writing (3) */
 const writing = qs("[data-home-writing]");
