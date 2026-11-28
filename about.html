@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" data-theme="daylight">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>about · joseph's little corner</title>
+  <meta name="description" content="About Joseph: a data analyst from Nairobi who went from industrial chemistry to cleaning, checking and analysing data.">
+  <meta name="author" content="Joseph Mwangi Njuguna">
+  <meta name="theme-color" content="#ffd23f">
+  <link rel="canonical" href="https://mwangijoseph-25.github.io/little-corner/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="joseph's little corner">
+  <meta property="og:title" content="about · joseph's little corner">
+  <meta property="og:description" content="About Joseph: a data analyst from Nairobi who went from industrial chemistry to cleaning, checking and analysing data.">
+  <meta property="og:url" content="https://mwangijoseph-25.github.io/little-corner/about.html">
+  <meta property="og:image" content="https://mwangijoseph-25.github.io/little-corner/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bungee&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>try{var t=JSON.parse(localStorage.getItem("theme"));if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="about">
+  <header class="site-header" data-site-header>
+    <noscript><p>This little corner works best with JavaScript on, but every page is still here: <a href="index.html">home</a> · <a href="about.html">about</a> · <a href="projects.html">projects</a> · <a href="writing.html">writing</a> · <a href="notebook.html">notebook</a> · <a href="guestbook.html">guestbook</a> · <a href="now.html">now</a> · <a href="contact.html">contact</a></p></noscript>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="about-hero" aria-labelledby="about-title">
+      <figure class="polaroid">
+        <span class="tape tape--sun" aria-hidden="true"></span>
+        <img data-about-photo src="assets/images/avatar.svg" alt="" width="400" height="400" loading="lazy">
+        <figcaption data-about-caption></figcaption>
+      </figure>
+      <div>
+        <p class="hero__hello">the person behind the code</p>
+        <h1 class="page-title" id="about-title">about me</h1>
+        <p class="page-intro">I'm <strong data-about-name></strong>, based in <span data-about-location></span>. I like data that's been checked twice and charts that tell the truth. Here's a scrapbook of how I got here and what I'm into.</p>
+        <p><a class="btn btn--small" href="now.html">what I'm doing now →</a> <a class="btn btn--small btn--alt" href="contact.html">say hello →</a></p>
+      </div>
+    </section>
+
+    <div class="section scrapbook">
+      <section class="scrap scrap--wide scrap--lined scrap--tilt-l" aria-labelledby="journey" data-reveal>
+        <span class="tape" aria-hidden="true"></span>
+        <h2 id="journey">my journey so far</h2>
+        <ol class="timeline" data-about-journey></ol>
+      </section>
+      <section class="scrap scrap--third scrap--grid scrap--tilt-r" aria-labelledby="enjoy" data-reveal>
+        <span class="tape tape--lime" aria-hidden="true"></span>
+        <h2 id="enjoy">what I enjoy building</h2>
+        <div data-about-enjoy></div>
+      </section>
+      <section class="scrap scrap--half" aria-labelledby="approach" data-reveal>
+        <span class="tape tape--sky" aria-hidden="true"></span>
+        <h2 id="approach">how I solve problems</h2>
+        <div data-about-approach></div>
+      </section>
+      <section class="scrap scrap--half scrap--lined scrap--tilt-l" aria-labelledby="motivation" data-reveal>
+        <span class="tape tape--lavender" aria-hidden="true"></span>
+        <h2 id="motivation">what motivates me</h2>
+        <div data-about-motivation></div>
+      </section>
+      <section class="scrap scrap--third scrap--tilt-r" aria-labelledby="learning" data-reveal>
+        <span class="tape tape--sun" aria-hidden="true"></span>
+        <h2 id="learning">currently learning</h2>
+        <div data-about-learning></div>
+      </section>
+      <section class="scrap scrap--third scrap--grid" aria-labelledby="interests" data-reveal>
+        <span class="tape tape--pink" aria-hidden="true"></span>
+        <h2 id="interests">off the clock</h2>
+        <div data-about-interests></div>
+      </section>
+      <section class="scrap scrap--third scrap--tilt-l" aria-labelledby="toolbox" data-reveal>
+        <span class="tape tape--sky" aria-hidden="true"></span>
+        <h2 id="toolbox">my toolbox</h2>
+        <ul class="chip-row" data-about-toolbox></ul>
+      </section>
+    </div>
+
+    <section class="section" aria-labelledby="facts" data-reveal>
+      <div class="section__head">
+        <h2 class="section__title" id="facts">fun <span class="hl">facts</span></h2>
+        <p class="section__aside">collect them all ✦</p>
+      </div>
+      <ul class="facts" data-about-facts></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/pages.js"></script>
+</body>
+</html>

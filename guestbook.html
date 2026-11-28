@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-theme="daylight">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>guestbook · joseph's little corner</title>
+  <meta name="description" content="Sign Joseph's guestbook: leave a little note, pick a sticker, say hi.">
+  <meta name="author" content="Joseph Mwangi Njuguna">
+  <meta name="theme-color" content="#ffd23f">
+  <link rel="canonical" href="https://mwangijoseph-25.github.io/little-corner/guestbook.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="joseph's little corner">
+  <meta property="og:title" content="guestbook · joseph's little corner">
+  <meta property="og:description" content="Sign Joseph's guestbook: leave a little note, pick a sticker, say hi.">
+  <meta property="og:url" content="https://mwangijoseph-25.github.io/little-corner/guestbook.html">
+  <meta property="og:image" content="https://mwangijoseph-25.github.io/little-corner/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bungee&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>try{var t=JSON.parse(localStorage.getItem("theme"));if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="guestbook">
+  <header class="site-header" data-site-header>
+    <noscript><p>This little corner works best with JavaScript on, but every page is still here: <a href="index.html">home</a> · <a href="about.html">about</a> · <a href="projects.html">projects</a> · <a href="writing.html">writing</a> · <a href="notebook.html">notebook</a> · <a href="guestbook.html">guestbook</a> · <a href="now.html">now</a> · <a href="contact.html">contact</a></p></noscript>
+  </header>
+
+  <main id="main" class="wrap">
+    <h1 class="page-title">guestbook</h1>
+    <p class="page-intro">Leave a little note! Say hi, tell me how you found this place, or just leave a sticker. Notes appear once I've read them (that keeps the spam robots out).</p>
+
+    <div class="section notebook-side">
+      <div class="window ">
+          <div class="window__bar window__bar--pink"><span>sign_the_book.exe</span><span class="window__buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+          <div class="window__body">
+            <form class="form" data-guestbook-form novalidate>
+              <div class="field">
+                <label for="gb-name">your name <span class="hint">(a nickname is fine)</span></label>
+                <input class="input" id="gb-name" name="name" type="text" maxlength="40" autocomplete="nickname" required>
+              </div>
+              <div class="field">
+                <label for="gb-message">your note</label>
+                <textarea class="textarea" id="gb-message" name="message" maxlength="500" rows="4" required placeholder="hello from…"></textarea>
+                <output class="counter" data-counter for="gb-message">0 / 500</output>
+              </div>
+              <fieldset class="field sticker-picker">
+                <legend>pick a sticker <span class="hint">(optional)</span></legend>
+                <div class="sticker-picker__options">
+                  <input type="radio" name="sticker" id="st-star" value="star"><label for="st-star" title="star">★</label>
+                  <input type="radio" name="sticker" id="st-heart" value="heart"><label for="st-heart" title="heart">♥</label>
+                  <input type="radio" name="sticker" id="st-flower" value="flower"><label for="st-flower" title="flower">✿</label>
+                  <input type="radio" name="sticker" id="st-smile" value="smile"><label for="st-smile" title="smile">☺</label>
+                  <input type="radio" name="sticker" id="st-sparkle" value="sparkle"><label for="st-sparkle" title="sparkle">✦</label>
+                  <input type="radio" name="sticker" id="st-coffee" value="coffee"><label for="st-coffee" title="coffee">☕</label>
+                </div>
+              </fieldset>
+              <div class="honeypot" aria-hidden="true">
+                <label for="gb-website">Leave this empty</label>
+                <input id="gb-website" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn" type="submit">✎ sign the guestbook</button>
+              <p class="form-status" data-guestbook-status role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      <div>
+        <p class="stamp">house rules</p>
+        <ul class="doodle-list" style="margin-top:1rem">
+          <li>be kind</li>
+          <li>no links, no ads</li>
+          <li>notes show up after a quick read</li>
+          <li>a few notes per visitor per day</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="entries-title">
+      <div class="section__head">
+        <h2 class="section__title" id="entries-title">notes from <span class="hl">visitors</span></h2>
+        <p class="section__aside">thank you for stopping by ♥</p>
+      </div>
+      <ul class="postcards" data-guestbook-list></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/guestbook.js"></script>
+</body>
+</html>

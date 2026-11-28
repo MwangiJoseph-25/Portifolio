@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Illustrated avatar: a smiling retro computer</title>
+  <rect width="400" height="400" fill="#c3b2ff"/>
+  <g fill="#fff4df" opacity=".55">
+    <circle cx="60" cy="70" r="6"/><circle cx="340" cy="60" r="4"/><circle cx="330" cy="330" r="7"/><circle cx="70" cy="320" r="4"/>
+  </g>
+  <path d="M52 110 l8 -18 8 18 18 8 -18 8 -8 18 -8 -18 -18 -8z" fill="#ffd23f" stroke="#2b2a33" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M330 120 l6 -13 6 13 13 6 -13 6 -6 13 -6 -13 -13 -6z" fill="#ff8cc6" stroke="#2b2a33" stroke-width="4" stroke-linejoin="round"/>
+  <!-- monitor -->
+  <rect x="88" y="78" width="224" height="190" rx="22" fill="#fff4df" stroke="#2b2a33" stroke-width="8"/>
+  <rect x="112" y="102" width="176" height="128" rx="10" fill="#2b2a33"/>
+  <rect x="112" y="102" width="176" height="128" rx="10" fill="#74cdf2" opacity=".18"/>
+  <!-- face -->
+  <rect x="152" y="138" width="14" height="22" rx="3" fill="#b4e36b"/>
+  <rect x="234" y="138" width="14" height="22" rx="3" fill="#b4e36b"/>
+  <path d="M160 184 q40 30 80 0" fill="none" stroke="#b4e36b" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="140" cy="182" r="9" fill="#ff8cc6" opacity=".8"/>
+  <circle cx="260" cy="182" r="9" fill="#ff8cc6" opacity=".8"/>
+  <!-- details -->
+  <circle cx="276" cy="249" r="7" fill="#b4e36b" stroke="#2b2a33" stroke-width="4"/>
+  <rect x="120" y="243" width="60" height="10" rx="5" fill="#2b2a33" opacity=".25"/>
+  <!-- stand -->
+  <path d="M170 268 h60 l12 40 h-84z" fill="#ffa35c" stroke="#2b2a33" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="110" y="304" width="180" height="26" rx="10" fill="#ffd23f" stroke="#2b2a33" stroke-width="8"/>
+  <g fill="#2b2a33"><rect x="132" y="313" width="16" height="8" rx="2"/><rect x="156" y="313" width="16" height="8" rx="2"/><rect x="180" y="313" width="40" height="8" rx="2"/><rect x="228" y="313" width="16" height="8" rx="2"/><rect x="252" y="313" width="16" height="8" rx="2"/></g>
+</svg>

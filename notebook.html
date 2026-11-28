@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-theme="daylight">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>notebook · joseph's little corner</title>
+  <meta name="description" content="The Visitors' Notebook: a shared page of ideas, recommendations, discoveries and advice left by visitors.">
+  <meta name="author" content="Joseph Mwangi Njuguna">
+  <meta name="theme-color" content="#ffd23f">
+  <link rel="canonical" href="https://mwangijoseph-25.github.io/little-corner/notebook.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="joseph's little corner">
+  <meta property="og:title" content="notebook · joseph's little corner">
+  <meta property="og:description" content="The Visitors' Notebook: a shared page of ideas, recommendations, discoveries and advice left by visitors.">
+  <meta property="og:url" content="https://mwangijoseph-25.github.io/little-corner/notebook.html">
+  <meta property="og:image" content="https://mwangijoseph-25.github.io/little-corner/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bungee&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>try{var t=JSON.parse(localStorage.getItem("theme"));if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="notebook">
+  <header class="site-header" data-site-header>
+    <noscript><p>This little corner works best with JavaScript on, but every page is still here: <a href="index.html">home</a> · <a href="about.html">about</a> · <a href="projects.html">projects</a> · <a href="writing.html">writing</a> · <a href="notebook.html">notebook</a> · <a href="guestbook.html">guestbook</a> · <a href="now.html">now</a> · <a href="contact.html">contact</a></p></noscript>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="hero__hello">a shared creative space</p>
+    <h1 class="page-title">the visitors' notebook</h1>
+    <p class="page-intro">The guestbook is for saying hi to me. This notebook is for each other: ideas, things you learned, a book or site worth knowing, a discovery, advice for the next visitor. <strong><span class="counter-badge" data-notebook-count>000</span> notes</strong> and counting.</p>
+
+    <section class="section notebook-layout" aria-labelledby="nb-title" data-notebook>
+      <div class="notebook">
+        <div class="notebook__spine" aria-hidden="true"></div>
+        <div class="notebook__page">
+          <div class="notebook__tabs" data-notebook-tabs role="group" aria-label="Notebook sections"></div>
+          <div class="notebook__head">
+            <h2 id="nb-title">recent pages</h2>
+            <span class="stamp">approved ✓</span>
+          </div>
+          <ul class="sticky-list" data-notebook-list aria-live="polite"></ul>
+          <nav class="pager" data-notebook-pager aria-label="Notebook pages"></nav>
+        </div>
+      </div>
+    </section>
+
+    <div class="section notebook-side">
+      <div class="window ">
+          <div class="window__bar window__bar--lime"><span>add_your_note.txt</span><span class="window__buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+          <div class="window__body">
+            <p class="hand" style="margin-top:0">Found something interesting? Leave a little something in the notebook.</p>
+            <form class="form" data-notebook-form novalidate>
+              <div class="field">
+                <label for="nb-name">your name <span class="hint">(leave empty to stay anonymous)</span></label>
+                <input class="input" id="nb-name" name="name" type="text" maxlength="40" autocomplete="nickname">
+              </div>
+              <div class="field">
+                <label for="nb-category">what kind of note?</label>
+                <select class="select" id="nb-category" name="category" required>
+                  <option value="thoughts">☁ random thought</option>
+                  <option value="ideas">💡 an idea</option>
+                  <option value="recommendations">★ a recommendation (book, article, resource)</option>
+                  <option value="learning">✎ something I learned</option>
+                  <option value="discoveries">✦ an interesting discovery</option>
+                  <option value="advice">♥ advice for other visitors</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="nb-content">your note <span class="hint">(short and sweet)</span></label>
+                <textarea class="textarea" id="nb-content" name="content" maxlength="280" rows="4" required placeholder="today I learned…"></textarea>
+                <output class="counter" data-counter for="nb-content">0 / 280</output>
+              </div>
+              <div class="field">
+                <label for="nb-link">a link <span class="hint">(optional, e.g. a useful website)</span></label>
+                <input class="input" id="nb-link" name="link" type="url" maxlength="300" inputmode="url" placeholder="https://">
+              </div>
+              <div class="honeypot" aria-hidden="true">
+                <label for="nb-website">Leave this empty</label>
+                <input id="nb-website" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button class="btn btn--pink" type="submit">✎ glue it into the notebook</button>
+              <p class="form-status" data-notebook-status role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      <div class="window ">
+          <div class="window__bar window__bar--sky"><span>random_page.exe</span><span class="window__buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+          <div class="window__body">
+            <p>Feeling lucky? Open the notebook to a random page.</p>
+            <button class="btn btn--alt" type="button" data-random-note>🎲 open a random page</button>
+            <div class="random-output" data-random-output aria-live="polite"></div>
+          </div>
+        </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/notebook.js"></script>
+</body>
+</html>

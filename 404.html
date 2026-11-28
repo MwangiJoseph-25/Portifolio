@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="daylight">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <!-- GitHub Pages serves this file for missing URLs at ANY depth, so relative
+       links would break. Work out the site root first and set <base>.
+       Project site (username.github.io/repo/...) → "/repo/"; custom domain or
+       user site → "/". Set FORCE_BASE if you need to override it. -->
+  <script>
+    (function () {
+      var FORCE_BASE = null; // e.g. "/little-corner/"
+      var base = FORCE_BASE;
+      if (!base) {
+        var first = location.pathname.split("/").filter(Boolean)[0];
+        var isProjectSite = /\.github\.io$/i.test(location.hostname) && first && !/\.html?$/i.test(first);
+        base = isProjectSite ? "/" + first + "/" : "/";
+      }
+      document.write('<base href="' + base + '">');
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · lost in the corner</title>
+  <meta name="description" content="This page wandered off.">
+  <meta name="author" content="Joseph Mwangi Njuguna">
+  <meta name="theme-color" content="#ffd23f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="joseph's little corner">
+  <meta property="og:title" content="404 · lost in the corner">
+  <meta property="og:description" content="This page wandered off.">
+  <meta property="og:image" content="https://mwangijoseph-25.github.io/little-corner/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bungee&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>try{var t=JSON.parse(localStorage.getItem("theme"));if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="404">
+  <header class="site-header" data-site-header></header>
+  <main id="main" class="wrap lost">
+    <p class="lost__code" aria-hidden="true">404</p>
+    <h1 class="page-title" style="font-size:clamp(1.6rem,5vw,2.6rem)">this page wandered off</h1>
+    <p class="hand">it might be out getting snacks. or it never existed. either way, it's not here.</p>
+    <div class="window">
+      <div class="window__bar window__bar--pink"><span>error.exe</span><span class="window__buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+      <div class="window__body">
+        <p style="font-family:var(--font-mono);font-size:.9rem">C:\&gt; find "<span data-lost-path>this page</span>"<br>File not found.<br>C:\&gt; suggest --nice-places<span class="cursor" aria-hidden="true">▌</span></p>
+        <div class="lost__links">
+          <a class="btn" href="index.html">⌂ go home</a>
+          <a class="btn btn--alt" href="projects.html">see projects</a>
+          <a class="btn btn--pink" href="notebook.html">read the notebook</a>
+          <button class="btn btn--small" type="button" data-random-thought>✦ cheer me up</button>
+        </div>
+        <p class="thought-bubble" data-thought-output aria-live="polite" style="text-align:center"></p>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer" data-site-footer></footer>
+  <script type="module" src="js/main.js"></script>
+  <script>document.querySelector("[data-lost-path]").textContent = location.pathname;</script>
+</body>
+</html>

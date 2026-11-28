@@ -1,0 +1,65 @@
+name: Update featured projects
+
+# Regenerates data/projects.json from your public repos.
+# - Runs every Monday, and whenever you click "Run workflow" in the Actions tab.
+# - If the ANTHROPIC_API_KEY repository secret is set, Claude reviews the repos;
+#   otherwise a transparent heuristic ranking is used.
+# - Commits the result, then redeploys the site.
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-projects
+  cancel-in-progress: true
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install script dependencies
+        run: npm install --prefix scripts --no-audit --no-fund
+
+      - name: Generate data/projects.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+        run: node scripts/generate-projects.mjs
+
+      - name: Commit if changed
+        id: commit
+        run: |
+          if git diff --quiet -- data/projects.json; then
+            echo "No changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/projects.json
+            git commit -m "Update featured projects"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    needs: curate
+    if: needs.curate.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

@@ -1,0 +1,13 @@
+{
+  "name": "little-corner-scripts",
+  "private": true,
+  "description": "Helper scripts run by GitHub Actions. The website itself has no build step and no dependencies.",
+  "type": "module",
+  "scripts": {
+    "projects": "node generate-projects.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "zod": "^3.25.0"
+  }
+}

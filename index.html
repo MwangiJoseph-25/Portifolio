@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" data-theme="daylight">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>joseph's little corner of the internet</title>
+  <meta name="description" content="A colorful little corner of the internet where Joseph shares what he builds, what he thinks about, and the things he discovers.">
+  <meta name="author" content="Joseph Mwangi Njuguna">
+  <meta name="theme-color" content="#ffd23f">
+  <link rel="canonical" href="https://mwangijoseph-25.github.io/little-corner/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="joseph's little corner">
+  <meta property="og:title" content="joseph's little corner of the internet">
+  <meta property="og:description" content="A colorful little corner of the internet where Joseph shares what he builds, what he thinks about, and the things he discovers.">
+  <meta property="og:url" content="https://mwangijoseph-25.github.io/little-corner/">
+  <meta property="og:image" content="https://mwangijoseph-25.github.io/little-corner/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bungee&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>try{var t=JSON.parse(localStorage.getItem("theme"));if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="home">
+  <header class="site-header" data-site-header>
+    <noscript><p>This little corner works best with JavaScript on, but every page is still here: <a href="index.html">home</a> · <a href="about.html">about</a> · <a href="projects.html">projects</a> · <a href="writing.html">writing</a> · <a href="notebook.html">notebook</a> · <a href="guestbook.html">guestbook</a> · <a href="now.html">now</a> · <a href="contact.html">contact</a></p></noscript>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero__text">
+        <p class="hero__hello">hi there, welcome in! I'm…</p>
+        <h1 class="hero__name" id="hero-name" data-name>joseph</h1>
+        <p class="hero__role" data-role></p>
+        <p class="hero__intro" data-intro></p>
+        <p class="availability" data-availability></p>
+        <ul class="socials" data-socials aria-label="Find me elsewhere"></ul>
+      </div>
+      <div class="hero__visual">
+        <span class="sticker hero__note hero__note--a" aria-hidden="true">that's me!</span>
+        <span class="sticker hero__note hero__note--b" aria-hidden="true">click me 5×</span>
+        <span class="doodle doodle--star" aria-hidden="true">★</span>
+        <span class="doodle doodle--heart" aria-hidden="true">♥</span>
+        <div class="window avatar-window">
+          <div class="window__bar window__bar--pink"><span>me.bmp</span><span class="window__buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+          <div class="window__body">
+            <button type="button" class="avatar-btn" data-avatar aria-label="Avatar (try clicking it a few times)"><img src="assets/images/avatar.svg" alt="" width="400" height="400"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section strip" aria-label="A little about what I do" data-reveal>
+      <div class="window ">
+          <div class="window__bar window__bar--sun"><span>what_i_build.txt</span><span class="window__buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+          <div class="window__body">
+            <ul class="builds" data-builds></ul>
+          </div>
+        </div>
+      <div class="window ">
+          <div class="window__bar window__bar--lime"><span>currently_into.exe</span><span class="window__buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+          <div class="window__body">
+            <ul class="interests" data-interests></ul>
+          </div>
+        </div>
+      <div class="window ">
+          <div class="window__bar window__bar--lavender"><span>thoughts.wav</span><span class="window__buttons" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+          <div class="window__body">
+            <div class="thought-box"><button class="btn btn--small btn--pink" type="button" data-random-thought>✦ give me a thought</button><p class="thought-bubble" data-thought-output aria-live="polite">“Check the data before you trust the chart.”</p></div>
+          </div>
+        </div>
+    </section>
+
+    <section class="section" aria-labelledby="writing-title" data-reveal>
+      <div class="section__head">
+        <h2 class="section__title" id="writing-title">fresh <span class="hl">ink</span></h2>
+        <p class="section__aside">my latest posts on dev.to ↓</p>
+      </div>
+      <div class="grid-3" data-home-writing></div>
+      <p style="margin-top:1.5rem"><a class="btn btn--alt" href="writing.html">read all my writing →</a></p>
+    </section>
+
+    <section class="section" aria-labelledby="projects-title" data-reveal>
+      <div class="section__head">
+        <h2 class="section__title" id="projects-title">things I <span class="hl">made</span></h2>
+        <p class="section__aside">three favourites from the filing cabinet</p>
+      </div>
+      <div class="grid-3" data-home-projects></div>
+      <p style="margin-top:1.5rem"><a class="btn" href="projects.html">explore all repositories →</a></p>
+    </section>
+
+    <section class="section teaser" aria-label="Visitors' notebook and guestbook" data-reveal>
+      <div>
+        <div class="section__head">
+          <h2 class="section__title">the visitors' <span class="hl">notebook</span></h2>
+          <p class="section__aside"><span class="counter-badge" data-home-notebook-count>000</span> notes so far</p>
+        </div>
+        <p>Found something interesting? Leave a little something in the notebook: an idea, a good link, something you learned, advice for the next visitor.</p>
+        <ul class="sticky-list" data-home-notebook></ul>
+        <p style="margin-top:1.5rem"><a class="btn btn--pink" href="notebook.html">open the notebook ✎</a></p>
+      </div>
+      <aside class="guestbook-cta" aria-labelledby="gb-title">
+        <span class="tape tape--sky" aria-hidden="true"></span>
+        <h2 id="gb-title">sign my guestbook!</h2>
+        <p class="hand">it's like a fridge door for the internet. say hi, leave a sticker, tell me where you're visiting from ♥</p>
+        <a class="btn" href="guestbook.html">leave a little note →</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

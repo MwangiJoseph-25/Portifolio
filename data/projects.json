@@ -1,0 +1,155 @@
+{
+  "generated_at": "2026-11-28T20:44:39.352Z",
+  "method": "heuristic",
+  "username": "MwangiJoseph-25",
+  "featured": [
+    {
+      "repo": "Malaria_Cell_Checker",
+      "name": "Malaria Cell Checker",
+      "description": "A machine learning web application that classifies microscopic blood cell images as Parasitized or Uninfected using a convolutional neural network (CNN).",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "Python",
+        "NumPy",
+        "TensorFlow",
+        "Keras",
+        "Streamlit"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/Malaria_Cell_Checker",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 1,
+      "updated": "2026-10-14T14:02:28Z"
+    },
+    {
+      "repo": "Kenya-Supermarket-Price-Comparison",
+      "name": "Kenya Supermarket Price Comparison",
+      "description": "A complete end to end data extraction and comparison project that scrapes product prices from major Kenyan supermarkets and provides a dashboard for price comparison.",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "Jupyter Notebook",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "HTML",
+        "Pandas",
+        "Flask",
+        "PostgreSQL"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/Kenya-Supermarket-Price-Comparison",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 1,
+      "updated": "2026-09-28T10:41:32Z"
+    },
+    {
+      "repo": "From_api_to_json_then_to_Dataframe",
+      "name": "From api to json then to Dataframe",
+      "description": "This project demonstrates a complete API to DataFrame to CSV workflow using Python and Jupyter notebooks.",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "Jupyter Notebook",
+        "Pandas",
+        "Jupyter"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/From_api_to_json_then_to_Dataframe",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 0,
+      "updated": "2026-05-11T06:55:44Z"
+    }
+  ],
+  "others": [
+    {
+      "repo": "pharmacy_retail_intelligence",
+      "name": "pharmacy retail intelligence",
+      "description": "",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "Jupyter Notebook",
+        "Python"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/pharmacy_retail_intelligence",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 0,
+      "updated": "2026-11-07T00:11:58Z"
+    },
+    {
+      "repo": "Tembo_Hotel_Booking_Operations",
+      "name": "Tembo Hotel Booking Operations",
+      "description": "A comprehensive data analysis and management project for Tembo Hotel, focusing on booking operations, guest management, and hotel services optimization.",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "PostgreSQL"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/Tembo_Hotel_Booking_Operations",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 1,
+      "updated": "2026-09-28T10:44:58Z"
+    },
+    {
+      "repo": "EDA_on_HIV_ART_Patients_Health_Records",
+      "name": "EDA on HIV ART Patients Health Records",
+      "description": "",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "Jupyter Notebook"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/EDA_on_HIV_ART_Patients_Health_Records",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 1,
+      "updated": "2026-09-28T10:40:04Z"
+    },
+    {
+      "repo": "Pandas_Fundamentals",
+      "name": "Pandas Fundamentals",
+      "description": "",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "Jupyter Notebook",
+        "Pandas"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/Pandas_Fundamentals",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 1,
+      "updated": "2026-09-28T10:28:27Z"
+    },
+    {
+      "repo": "SQL-Practice",
+      "name": "SQL Practice",
+      "description": "",
+      "problem": "",
+      "highlights": [],
+      "technologies": [],
+      "url": "https://github.com/MwangiJoseph-25/SQL-Practice",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 0,
+      "updated": "2026-09-28T10:21:51Z"
+    },
+    {
+      "repo": "PowerBI_Projects",
+      "name": "PowerBI Projects",
+      "description": "A powerBI Dashboard and Reports file.pbix",
+      "problem": "",
+      "highlights": [],
+      "technologies": [],
+      "url": "https://github.com/MwangiJoseph-25/PowerBI_Projects",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 0,
+      "updated": "2026-04-05T21:18:56Z"
+    }
+  ]
+}

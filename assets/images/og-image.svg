@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#2b2a33" stroke-opacity=".08" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#fff4df"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect x="80" y="80" width="1040" height="470" rx="24" fill="#fffbf3" stroke="#2b2a33" stroke-width="8"/>
+  <rect x="96" y="96" width="1040" height="470" rx="24" fill="none" stroke="#2b2a33" stroke-width="8" opacity=".25"/>
+  <path d="M80 104a24 24 0 0 1 24-24h992a24 24 0 0 1 24 24v44H80z" fill="#74cdf2" stroke="#2b2a33" stroke-width="8"/>
+  <circle cx="130" cy="114" r="12" fill="#ff8cc6" stroke="#2b2a33" stroke-width="5"/>
+  <circle cx="168" cy="114" r="12" fill="#ffd23f" stroke="#2b2a33" stroke-width="5"/>
+  <circle cx="206" cy="114" r="12" fill="#b4e36b" stroke="#2b2a33" stroke-width="5"/>
+  <text x="250" y="126" font-family="Courier New, monospace" font-size="32" font-weight="700" fill="#2b2a33">http://joseph.corner/</text>
+  <text x="140" y="330" font-family="Arial Black, Arial, sans-serif" font-size="150" font-weight="900" fill="#74cdf2">joseph</text>
+  <text x="132" y="322" font-family="Arial Black, Arial, sans-serif" font-size="150" font-weight="900" fill="#ff8cc6">joseph</text>
+  <text x="124" y="314" font-family="Arial Black, Arial, sans-serif" font-size="150" font-weight="900" fill="#2b2a33">joseph</text>
+  <rect x="130" y="370" width="660" height="56" fill="#2b2a33" transform="rotate(-1 460 398)"/>
+  <text x="150" y="409" font-family="Courier New, monospace" font-size="32" font-weight="700" fill="#ffd23f" transform="rotate(-1 460 398)">my little corner of the internet</text>
+  <text x="130" y="490" font-family="Comic Sans MS, cursive" font-size="34" fill="#55525f">projects · writing · a guestbook · a visitors' notebook</text>
+  <g transform="translate(870 210) rotate(8)">
+    <rect width="200" height="200" rx="18" fill="#c3b2ff" stroke="#2b2a33" stroke-width="8"/>
+    <rect x="34" y="40" width="132" height="96" rx="10" fill="#2b2a33"/>
+    <rect x="68" y="66" width="10" height="18" fill="#b4e36b"/><rect x="122" y="66" width="10" height="18" fill="#b4e36b"/>
+    <path d="M76 104q24 18 48 0" fill="none" stroke="#b4e36b" stroke-width="7" stroke-linecap="round"/>
+    <rect x="60" y="150" width="80" height="22" rx="8" fill="#ffd23f" stroke="#2b2a33" stroke-width="6"/>
+  </g>
+  <path d="M1000 470l10 -22 10 22 22 10 -22 10 -10 22 -10 -22 -22 -10z" fill="#ffd23f" stroke="#2b2a33" stroke-width="5" stroke-linejoin="round"/>
+</svg>

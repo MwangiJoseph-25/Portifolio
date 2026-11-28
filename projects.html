@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" data-theme="daylight">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>projects · joseph's little corner</title>
+  <meta name="description" content="Projects by Joseph: data analysis, dashboards, machine learning and more, pulled live from GitHub.">
+  <meta name="author" content="Joseph Mwangi Njuguna">
+  <meta name="theme-color" content="#ffd23f">
+  <link rel="canonical" href="https://mwangijoseph-25.github.io/little-corner/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="joseph's little corner">
+  <meta property="og:title" content="projects · joseph's little corner">
+  <meta property="og:description" content="Projects by Joseph: data analysis, dashboards, machine learning and more, pulled live from GitHub.">
+  <meta property="og:url" content="https://mwangijoseph-25.github.io/little-corner/projects.html">
+  <meta property="og:image" content="https://mwangijoseph-25.github.io/little-corner/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bungee&family=Caveat:wght@500;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>try{var t=JSON.parse(localStorage.getItem("theme"));if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body data-page="projects">
+  <header class="site-header" data-site-header>
+    <noscript><p>This little corner works best with JavaScript on, but every page is still here: <a href="index.html">home</a> · <a href="about.html">about</a> · <a href="projects.html">projects</a> · <a href="writing.html">writing</a> · <a href="notebook.html">notebook</a> · <a href="guestbook.html">guestbook</a> · <a href="now.html">now</a> · <a href="contact.html">contact</a></p></noscript>
+  </header>
+
+  <main id="main" class="wrap">
+    <h1 class="page-title">projects</h1>
+    <p class="page-intro">The filing cabinet. Three featured projects up top, then every public repository on the shelf, pulled live from GitHub.</p>
+
+    <section class="section" aria-labelledby="featured-title">
+      <div class="section__head">
+        <h2 class="section__title" id="featured-title">featured <span class="hl">files</span></h2>
+        <p class="section__aside" data-projects-note></p>
+      </div>
+      <div class="grid-3" data-projects-featured></div>
+    </section>
+
+    <section class="section" aria-labelledby="shelf-title">
+      <div class="section__head">
+        <h2 class="section__title" id="shelf-title">the whole <span class="hl">shelf</span></h2>
+        <p class="section__aside">showing <span data-repo-count>…</span> repos</p>
+      </div>
+      <div class="chip-row" role="search">
+        <label class="visually-hidden" for="repo-search">Search repositories</label>
+        <input class="input" id="repo-search" type="search" placeholder="search repos…" data-repo-search style="max-width:320px">
+        <label class="visually-hidden" for="repo-language">Filter by language</label>
+        <select class="select" id="repo-language" data-repo-language style="max-width:220px"><option value="all">all languages</option></select>
+      </div>
+      <ul class="shelf" data-projects-all></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/projects.js"></script>
+</body>
+</html>
