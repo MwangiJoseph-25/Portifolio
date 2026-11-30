@@ -1,12 +1,34 @@
 {
-  "generated_at": "2026-11-28T20:44:39.352Z",
+  "generated_at": "2026-11-30T19:24:21.663Z",
   "method": "heuristic",
   "username": "MwangiJoseph-25",
   "featured": [
     {
+      "repo": "Portifolio",
+      "name": "Portifolio",
+      "description": "Personal portfolio website built with plain HTML, CSS and JavaScript that showcases my projects, Dev.to articles and a visitor guestbook, with featured projects updated weekly through GitHub Actions and hosted on GitHub Pages.",
+      "problem": "",
+      "highlights": [
+        "All repositories on the projects page are fetched live from the GitHub API (cached for 60 minutes; forks and anything in github.hideRepos are hidden).",
+        "Manual control: edit data/project overrides.json :",
+        "Live demo links come from the repo's \"Website\" field (or GitHub Pages). Screenshots come from the first image in the README."
+      ],
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "PLpgSQL"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/Portifolio",
+      "homepage": "https://mwangijoseph-25.github.io/Portifolio/",
+      "screenshot": "",
+      "stars": 0,
+      "updated": "2026-11-29T00:03:40Z"
+    },
+    {
       "repo": "Malaria_Cell_Checker",
       "name": "Malaria Cell Checker",
-      "description": "A machine learning web application that classifies microscopic blood cell images as Parasitized or Uninfected using a convolutional neural network (CNN).",
+      "description": "Streamlit web app that uses a TensorFlow/Keras CNN to classify microscopic blood-cell images as parasitized or uninfected, reaching about 95% test accuracy. For educational demonstration only, not diagnosis.",
       "problem": "",
       "highlights": [],
       "technologies": [
@@ -23,9 +45,61 @@
       "updated": "2026-10-14T14:02:28Z"
     },
     {
+      "repo": "EDA_on_HIV_ART_Patients_Health_Records",
+      "name": "EDA on HIV ART Patients Health Records",
+      "description": "Data cleaning and exploratory analysis of patient-level HIV/ART records using pandas and matplotlib, examining viral suppression, treatment outcomes, WHO stage and nutritional status by sex, age group and county.",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "Jupyter Notebook",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Jupyter"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/EDA_on_HIV_ART_Patients_Health_Records",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 1,
+      "updated": "2026-11-29T01:16:10Z"
+    }
+  ],
+  "others": [
+    {
+      "repo": "pharmacy_retail_intelligence",
+      "name": "pharmacy retail intelligence",
+      "description": "End-to-end customer and sales analytics capstone for a simulated Kenyan pharmacy chain, covering synthetic data generation, PostgreSQL inventory analysis, EDA, statistical testing and an XGBoost demand forecasting model.",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "Jupyter Notebook",
+        "Python"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/pharmacy_retail_intelligence",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 0,
+      "updated": "2026-11-07T00:11:58Z"
+    },
+    {
+      "repo": "Tembo_Hotel_Booking_Operations",
+      "name": "Tembo Hotel Booking Operations",
+      "description": "SQL data-cleaning and analysis project on a messy hotel booking dataset, using PostgreSQL to remove duplicates, standardise records and report on occupancy, revenue, payment methods and guest ratings.",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "PostgreSQL"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/Tembo_Hotel_Booking_Operations",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 1,
+      "updated": "2026-09-28T10:44:58Z"
+    },
+    {
       "repo": "Kenya-Supermarket-Price-Comparison",
       "name": "Kenya Supermarket Price Comparison",
-      "description": "A complete end to end data extraction and comparison project that scrapes product prices from major Kenyan supermarkets and provides a dashboard for price comparison.",
+      "description": "End-to-end price comparison platform that scrapes products from Quickmart, Naivas and Eastmatt with Selenium, cleans them in pandas, stores them in PostgreSQL and serves them on a Flask dashboard.",
       "problem": "",
       "highlights": [],
       "technologies": [
@@ -43,71 +117,6 @@
       "screenshot": "",
       "stars": 1,
       "updated": "2026-09-28T10:41:32Z"
-    },
-    {
-      "repo": "From_api_to_json_then_to_Dataframe",
-      "name": "From api to json then to Dataframe",
-      "description": "This project demonstrates a complete API to DataFrame to CSV workflow using Python and Jupyter notebooks.",
-      "problem": "",
-      "highlights": [],
-      "technologies": [
-        "Jupyter Notebook",
-        "Pandas",
-        "Jupyter"
-      ],
-      "url": "https://github.com/MwangiJoseph-25/From_api_to_json_then_to_Dataframe",
-      "homepage": "",
-      "screenshot": "",
-      "stars": 0,
-      "updated": "2026-05-11T06:55:44Z"
-    }
-  ],
-  "others": [
-    {
-      "repo": "pharmacy_retail_intelligence",
-      "name": "pharmacy retail intelligence",
-      "description": "",
-      "problem": "",
-      "highlights": [],
-      "technologies": [
-        "Jupyter Notebook",
-        "Python"
-      ],
-      "url": "https://github.com/MwangiJoseph-25/pharmacy_retail_intelligence",
-      "homepage": "",
-      "screenshot": "",
-      "stars": 0,
-      "updated": "2026-11-07T00:11:58Z"
-    },
-    {
-      "repo": "Tembo_Hotel_Booking_Operations",
-      "name": "Tembo Hotel Booking Operations",
-      "description": "A comprehensive data analysis and management project for Tembo Hotel, focusing on booking operations, guest management, and hotel services optimization.",
-      "problem": "",
-      "highlights": [],
-      "technologies": [
-        "PostgreSQL"
-      ],
-      "url": "https://github.com/MwangiJoseph-25/Tembo_Hotel_Booking_Operations",
-      "homepage": "",
-      "screenshot": "",
-      "stars": 1,
-      "updated": "2026-09-28T10:44:58Z"
-    },
-    {
-      "repo": "EDA_on_HIV_ART_Patients_Health_Records",
-      "name": "EDA on HIV ART Patients Health Records",
-      "description": "",
-      "problem": "",
-      "highlights": [],
-      "technologies": [
-        "Jupyter Notebook"
-      ],
-      "url": "https://github.com/MwangiJoseph-25/EDA_on_HIV_ART_Patients_Health_Records",
-      "homepage": "",
-      "screenshot": "",
-      "stars": 1,
-      "updated": "2026-09-28T10:40:04Z"
     },
     {
       "repo": "Pandas_Fundamentals",
@@ -137,6 +146,23 @@
       "screenshot": "",
       "stars": 0,
       "updated": "2026-09-28T10:21:51Z"
+    },
+    {
+      "repo": "From_api_to_json_then_to_Dataframe",
+      "name": "From api to json then to Dataframe",
+      "description": "Python notebooks that pull data from public API endpoints, normalise the JSON into pandas DataFrames, run basic quality checks and export analysis-ready CSV files.",
+      "problem": "",
+      "highlights": [],
+      "technologies": [
+        "Jupyter Notebook",
+        "Pandas",
+        "Jupyter"
+      ],
+      "url": "https://github.com/MwangiJoseph-25/From_api_to_json_then_to_Dataframe",
+      "homepage": "",
+      "screenshot": "",
+      "stars": 0,
+      "updated": "2026-05-11T06:55:44Z"
     },
     {
       "repo": "PowerBI_Projects",
